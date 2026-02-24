@@ -1,5 +1,10 @@
+Note:-This is the dataset which i created by myself by collecting some information about my favourite sedans in Pakistan as the price may vary city to city .This is based on (Karachi) price 
+
+Many of the work is raw and cannot be done through mobile as it is all done on mobile (Google Cloud)
+
+
 Elantra-Civic-Price-Regression
- A Machine Learning model predicting 2026 market prices for sedans in Pakistan (Elantra CN7, Civic FE, Corolla) using Python and Linear Regression.
+A Machine Learning model predicting 2026 market prices for sedans in Pakistan (Elantra CN7, Civic FE, Corolla) using Python and Linear Regression.
  
 📊 Pakistan Sedan Price Predictor (2026)
 
